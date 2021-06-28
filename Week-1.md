@@ -1,4 +1,4 @@
-### Sprint Planning (Week 1 - Mon28 - Fry2) :
+### Sprint Planning (Week 1 - Mon28 - Fri2) :
 1.Dylan:
 
 2.Rose:
