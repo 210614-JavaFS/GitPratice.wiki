@@ -1,3 +1,17 @@
+### Sprint Planning:
+1.Dylan:
+2.Rose:
+3.June:
+4.Jose:
+5.Javier:
+6.Michael:
+7.Aaron:
+
+Possible Sprints General Layout:
+Week 1: Framework of the Project (Business logic using info on arrays)
+Week 2: Database Implementation
+Week 3: JUnit Testing
+----------------------------------------------------------------------------------------------
 ### Monday Standups:
 
 Weekend went good for everyone.
