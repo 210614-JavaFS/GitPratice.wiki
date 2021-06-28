@@ -13,7 +13,8 @@
 
 7.Aaron:
 
-Possible Sprints General Layout:
+### Possible Sprints General Layout:
+
 Week 1: Framework of the Project (Business logic using info on arrays)
 
 Week 2: Database Implementation
