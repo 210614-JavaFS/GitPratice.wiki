@@ -15,7 +15,9 @@
 
 Possible Sprints General Layout:
 Week 1: Framework of the Project (Business logic using info on arrays)
+
 Week 2: Database Implementation
+
 Week 3: JUnit Testing
 
 ----------------------------------------------------------------------------------------------
